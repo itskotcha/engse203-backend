@@ -27,7 +27,6 @@ io.on('connection', (socket) => {
         // ส่ง event 'chat message' กลับไปให้ client ทุกคนที่เชื่อมต่ออยู่
         io.emit('chat message', `[${socket.id} says]: ${msg}`);
     });
-
     socket.on('disconnect', () => {
         console.log('User disconnected:', socket.id);
     });
